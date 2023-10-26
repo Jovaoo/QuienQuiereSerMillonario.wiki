@@ -16,8 +16,6 @@ A continuación los wiframes de cada página:
 ![lose2](https://github.com/Jovaoo/QuienQuiereSerMillonario/assets/60856275/9de394ca-d987-4c9d-b6af-8951f6ee9119)
 
 
-# 5. Ranking (página de ranking global)
-![ranking](https://github.com/Jovaoo/QuienQuiereSerMillonario/assets/60856275/456f27da-989e-4ede-aa48-ef12f8a6dd45)
 
 # Diagrama de navegación entre páginas
 ![Diagrama sin título-Página-6 drawio (2)](https://github.com/Jovaoo/QuienQuiereSerMillonario/assets/60856275/380433c7-9842-45d0-ba62-46f1c420287c)
