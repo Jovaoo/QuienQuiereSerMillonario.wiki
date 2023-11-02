@@ -1,4 +1,5 @@
 El sistema de puntuación se basa en:
+
 Cada pregunta correcta, suma 30 puntos.
 Por cada 30 segundos que pasen del tiempo total, se restarán 15 puntos.
 
